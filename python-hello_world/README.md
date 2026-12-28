@@ -11,3 +11,5 @@ Float:, followed by the float number variable with only 2 digits
 5. Copy - Cut - Paste:prints the first 3 letters of the variable word,the last 2 letters of the variable word,word without the first and last letters
 
 6. Create a new sentence:prints object-oriented programming with Python
+
+7. Easter Egg: prints The Zen of Python, by TimPeters
