@@ -5,3 +5,5 @@ Print integer:Prints the integer stored in the variable number followed by Batte
 Float:, followed by the float number variable with only 2 digits
 
 3. Print string:prints 3 times a string stored in the variable str, followed by its first 9 characters 
+
+4. Play with strings:  prints Welcome to Holberton School!
