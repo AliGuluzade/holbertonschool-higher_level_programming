@@ -9,3 +9,5 @@ Float:, followed by the float number variable with only 2 digits
 4. Play with strings:  prints Welcome to Holberton School!
 
 5. Copy - Cut - Paste:prints the first 3 letters of the variable word,the last 2 letters of the variable word,word without the first and last letters
+
+6. Create a new sentence:prints object-oriented programming with Python
