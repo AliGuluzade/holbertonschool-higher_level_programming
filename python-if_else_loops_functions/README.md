@@ -1,0 +1,1 @@
+0. Positive anything is better than negative nothing:This program assigns a random signed number to the variable number eachtime it prints whether the number stored in the variable number is positive or negative.
