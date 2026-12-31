@@ -1,8 +1,7 @@
 #!/usr/bin/python3
-def uppercase(c):
-    for i in range(0, len(c)):
-        if ord(c[i]) > 96 and ord(c[i]) < 123:
-            print("{}".format(chr(ord(c[i])-32)), end="")
-        else:
-            print("{}".format(c[i]), end="")
+def uppercase(str):
+    for i in c:
+        if ord(i) > 96 and ord(i) < 123:
+            i = chr(ord(i)-32)
+        print("{}".format(i), end="")
     print()
